@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --page: #0b0b0d;
+  --surface-1: #141416;
+  --surface-2: #1a1a1d;
+  --copper: #b87333;
+  --copper-bright: #be7f3e;
+  --ink-primary: #f5f4f1;
+  --ink-secondary: #a8a69e;
+  --ink-muted: #6e6c66;
+  --hairline: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  border-color: var(--hairline);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px; /* clears the sticky nav on anchor jumps */
+}
+
+body {
+  background-color: var(--page);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Subtle copper aurora, once, top-left — pure CSS, no assets. */
+  background-image:
+    radial-gradient(70rem 40rem at 12% -8%, rgba(184, 115, 51, 0.14), transparent 60%),
+    radial-gradient(50rem 40rem at 100% 0%, rgba(58, 135, 229, 0.06), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* Tabular numerics for aligned columns */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+/* Recharts: kill the default focus outline on active elements */
+.recharts-wrapper:focus,
+.recharts-surface:focus {
+  outline: none;
+}
+
+/* Thin custom scrollbars inside scroll containers */
+.scroll-x {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.14) transparent;
+}
+.scroll-x::-webkit-scrollbar {
+  height: 8px;
+}
+.scroll-x::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+
+/* Range slider — copper themed, cross-browser */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  outline: none;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--copper-bright);
+  border: 3px solid #0b0b0d;
+  box-shadow: 0 0 0 1px rgba(184, 115, 51, 0.6);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+input[type='range']::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+input[type='range']::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--copper-bright);
+  border: 3px solid #0b0b0d;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "period": { "from": "2026-06-06", "to": "2026-07-06", "label": "Month 1 (seed)" },
+  "generated": "2026-07-06",
+  "pricing_basis": "Zoho Books Dubai org 719219457, cf_trader_price (fallback: selling rate, flagged)",
+  "summary": {
+    "cat1_total_aed": 301283,
+    "cat2_named_potential_aed": 105000,
+    "cat2_count": 7,
+    "cat3_count": 16,
+    "leads_total": 39,
+    "disclaimer": "Pipeline estimate at trader price. Most leads will not convert; this measures lead-flow value, not booked revenue."
+  },
+  "category1_calculated": [
+    { "customer": "IEG General Contracting LLC (Daniel)", "phone": "+91 96293 37497", "date": "2026-07-06", "emirate": "Abu Dhabi", "salesman": "Rafi AUH", "item": "Mapei Resfoam 1K-M jerrycan 20kg", "qty": "2500 kg = 125 jerrycans", "trader_price": 1104.75, "value_aed": 138093.75, "status": "open", "context": "PU injection grouting. Asked TDS, rate/kg, expansion ratio. Stock confirmed with Mapei factory." },
+    { "customer": "Almustaqbal Almushriq Building Materials LLC", "phone": "+971 55 297 7019", "date": "2026-06-15", "emirate": "Dubai (FOB)", "salesman": "Gulam (Project_Details.xlsx sent 04/07 — active)", "item": "Keraflex Maxi S1 Zero White 25kg", "qty": "625 bags", "trader_price": 68.32, "value_aed": 42700, "status": "open", "context": "Bulk tender-style RFQ, multiple items, FOB Dubai. Email m_a_suliman@yahoo.com." },
+    { "customer": "Almustaqbal Almushriq (same RFQ)", "phone": "+971 55 297 7019", "date": "2026-06-15", "item": "OYH silicone sealant 330ml", "qty": "600,000ml / 330ml = 1,819 bottles", "trader_price": 9, "value_aed": 16371, "status": "open", "context": "We proposed OYH as the silicone sealant (Mapei offered as Italian premium alt). Price 9 AED/bottle per Tarun.", "flags": ["price user-provided, not from Books"] },
+    { "customer": "Almustaqbal Almushriq (same RFQ)", "item": "Ultracolor Plus 8x2kg ALU box", "qty": "16 kg = 1 box", "value_aed": 168, "flags": ["trader price not set in Books; selling rate used"] },
+    { "customer": "Unknown (walk-in WhatsApp)", "phone": "+971 52 939 9455", "date": "2026-06-08", "salesman": "Alim", "item": "Kerabond Plus Grey 25kg", "qty": "1000 bags", "trader_price": 20.75, "value_aed": 20750, "status": "open", "context": "Direct qty given, price-first customer." },
+    { "customer": "RMB Contracting", "phone": "+971 50 280 5874", "date": "2026-06-11", "salesman": "Rafi AUH", "item": "Ultraplan Maxi 25kg self-levelling", "qty": "200 bags", "trader_price": 92.5, "value_aed": 18500, "status": "open" },
+    { "customer": "KAM Building Materials (Amin)", "phone": "+971 50 398 9122", "date": "2026-06-12", "salesman": "Alim", "item": "Keraflex Maxi S1 Zero Grey (120x120 tiles, 1050 sqm @5kg/m2 = 210 bags) + Keraflex Grey (60x60, 700 sqm @4kg/m2 = 112 bags)", "qty": "210 + 112 bags", "value_aed": 16808.4, "status": "open", "context": "BOQ image: tile glue by coverage. Coverage assumptions: large-format 5kg/m2, 60x60 4kg/m2.", "flags": ["coverage-based estimate"] },
+    { "customer": "Binnasser Hardware Trading (Mohamad Haris)", "phone": "+971 52 600 6570", "date": "2026-06-11", "salesman": "Mayur (AkzoNobel)", "item": "Dulux Magic Touch Mid Sheen 18L drum", "qty": "50 drums", "value_aed": 28750, "status": "open", "flags": ["trader price not set in Books; selling 575 used"] },
+    { "customer": "Al Enaam Building Material LLC", "phone": "+971 56 285 5672", "date": "2026-06-08", "emirate": "Abu Dhabi", "salesman": "Rafi AUH", "item": "Keraflex Grey 25kg", "qty": "150 bags", "trader_price": 43.5, "value_aed": 6525, "status": "open", "context": "Qty confirmed via voice note (Tarun)." },
+    { "customer": "Prime Timber and Hardware (Ajman)", "phone": "+971 50 117 5033", "date": "2026-06-10", "item": "Kerakoll Fugalite Color epoxy grout 3kg (KK64/107/4/2/10/50/76)", "qty": "5 buckets x 7 colours = 35", "trader_price": 120.75, "value_aed": 4226.25, "status": "open", "context": "Will collect from Dubai/Sharjah." },
+    { "customer": "Unknown", "phone": "+971 50 317 6737", "date": "2026-06-06", "salesman": "Zeeshan SHJ", "item": "Spray paint Grass Green RAL 6010 400ml (UGRAIT Spain)", "qty": "50 boxes x 12 = 600 pcs", "value_aed": 4800, "flags": ["UGRAIT brand not in Books; generic SPRAY PAINT @8 used"] },
+    { "customer": "Urgent injection-materials lead (Mudassir's customer)", "phone": "+971 52 134 2937", "date": "2026-06-08", "item": "Fosroc Nitofill EPLV 1L x20 (=1240) + SikaInject 1315 x10 + Keisertools W4006-BU x50", "qty": "partial", "value_aed": 1240, "status": "open", "flags": ["SikaInject & Keisertools not found in Books; alternates were offered — value understated"] },
+    { "customer": "The Club (Mohamed Tharik), Abu Dhabi", "phone": "+971 54 524 4119", "date": "2026-06-08", "salesman": "Ahmed Adel AUH", "item": "Ultracolor Plus 111 x3 + 110 x3 (@60) + Sika Ceram FLX24 White x6 (est 30)", "value_aed": 540, "flags": ["Sika Ceram estimated; floor tiles declined — we don't stock"] },
+    { "customer": "Belhasa Group (Md Nasir Uddin)", "phone": "+971 54 533 6579", "date": "2026-06-06", "salesman": "Zeeshan SHJ", "item": "Epoxy grout 3kg (from image, likely Kerapoxy-type)", "qty": "15 bags", "value_aed": 1811, "flags": ["product from image, priced at Fugalite-class 120.75 — verify"] }
+  ],
+  "category2_big_bids": [
+    { "customer": "Mood Makers Décor (Eng Areej)", "phone": "+971 56 360 8471", "date": "2026-06-13", "salesman": "Saeed + SN (apply)", "project": "Composite roofing system BOQ item 8.9 — 3,433 m2: lightweight concrete 125mm, 20mm screed, 4mm self-adhesive WP membrane, 50mm XPS 40kg/m3, geotextile 180g/m2, precast tiles 500x500x40, flashing", "proposal": "Mapei Topcem Pronto + Weber bituminous membrane", "potential_aed": 105000, "split": "≈75,000 supply + ≈30,000 apply (Sixty Newton)", "status": "open — rough estimate per Tarun" },
+    { "customer": "SCEGC — Shaanxi Construction Engineering Group Corp, Dubai Branch", "phone": "+971 50 897 8429", "date": "2026-06-08", "salesman": "Gulam", "project": "Laguna Project Dubai — formal email RFQ (info@lapizblue.com) w/ TRN cert + trade license. Brands: Sika/Fosroc/Mapei/Polybit/Weber", "materials": ["Waterstops & Water Bars", "Joint Fillers", "Concrete Admixtures", "Curing Compound", "Polymer-Modified Cement-Based Dampproofing System"], "potential_aed": null, "status": "open — big project, unquantified" },
+    { "customer": "Zahrat Al Saqer Technical Services (Muhammad)", "phone": "+971 52 395 7400", "date": "2026-06-12", "emirate": "Dubai", "salesman": "Adnan (+apply option)", "project": "PU waterproofing, rooftop 2,800 sqm", "potential_aed": null, "status": "open — product/spec not fixed" },
+    { "customer": "UAQ project (unnamed contractor)", "phone": "+971 52 641 9527", "date": "2026-07-04", "salesman": "Abeera (supply) + Salim/SN (apply)", "project": "400 m2, 14mm self-levelling Mapei Ultraplan Maxi, supply + apply, Umm Al Quwain", "potential_aed": null, "status": "open — pricing per sqm unknown; SN scope" },
+    { "customer": "Tarek (export buyer)", "phone": "+971 58 687 2525", "date": "2026-06-10", "project": "Epoxy flooring 10,000 sqm, products only, ship outside UAE", "potential_aed": null, "status": "open — huge qty, system unconfirmed" },
+    { "customer": "Buildsol Building Construction Materials Trading LLC", "phone": "+971 58 995 2325", "date": "2026-06-12", "salesman": "Alim (trader desk)", "project": "Trader onboarded — Mapei grout range, catalogue + colour file shared. Special trader pricing applies", "potential_aed": null, "status": "onboarded trader — recurring potential" },
+    { "customer": "Sadiq Kothari (Kuwait, reseller)", "phone": "+965 9795 2140", "date": "2026-06-10", "salesman": "Alim", "project": "Marble glue/mastic in tins-gallons, 'big quantity', export reseller", "potential_aed": null, "status": "FLAG — Tarun to confirm Cat 2 vs Cat 3" }
+  ],
+  "category3_low_value": [
+    { "customer": "Amani (individual)", "phone": "+971 50 891 6545", "date": "2026-06-06", "note": "image-only price ask → Vanessa" },
+    { "customer": "Shaanxi/Eslam waterproofing", "phone": "+971 50 970 1808", "date": "2026-06-10", "note": "small per image; already Gulam's customer" },
+    { "customer": "Ultrabond Eco S940 1K x5 buckets", "phone": "+971 50 803 2063? (Bluemer thread ref #3)", "date": "2026-06-08", "note": "small qty" },
+    { "customer": "Bluemer Global Trading (Ajay)", "phone": "+971 50 803 2063", "date": "2026-06-08", "note": "image BOQ, small → Zeeshan" },
+    { "customer": "Groutking — Fuga Fresca 132/141/142", "phone": "+971 50 869 0026", "date": "2026-06-13", "note": "no qty → Vanessa" },
+    { "customer": "Al Jolan Building Materials, RAK", "phone": "+880 1853-090638", "date": "2026-06-13", "note": "small lead → Zeeshan" },
+    { "customer": "Hamza — Ultracolor Plus 177 x1 bag", "phone": "+971 58 577 0667", "date": "2026-06-06", "est_aed": 60 },
+    { "customer": "Individual — Mapesil/sealant 149 x4 pcs", "phone": "+971 56 222 3342", "date": "2026-06-08", "note": "→ Vanessa" },
+    { "customer": "Fila Deterdek Pro x1", "phone": "+971 56 700 0036", "date": "2026-06-12" },
+    { "customer": "Beach 2 Barnyard — FD Smooth 331TX 5-10 bags recurring + microcement info, RAK", "phone": "+971 50 558 3667", "date": "2026-06-11", "note": "small recurring → Rehan SHJ" },
+    { "customer": "Acrylic latex paint 25L urgent (Plasti Dip alt)", "phone": "+971 52 677 8153", "date": "2026-06-10", "note": "→ Zeeshan" },
+    { "customer": "Virtual Trust (Althaf) — stucco putty 3 drums, tile blue 2pk, sandpaper 180 1 box", "phone": "+971 58 558 9103", "date": "2026-06-08" },
+    { "customer": "Yabiz Enterprises — Mapei waterproofing 2 bags", "phone": "+971 50 434 5327", "date": "2026-06-08" },
+    { "customer": "Business Platform (Shakir) — painting materials small list", "phone": "+971 56 116 0022", "date": "2026-06-08" },
+    { "customer": "LIVIN — villa grout 200sqm 60x120 1.5mm, Jebel Ali Hills", "phone": "+971 50 651 2205", "date": "2026-06-08", "note": "→ Adnan" },
+    { "customer": "Decor N More — quartz slabs 30-35 sqm kitchen counter", "phone": "+971 56 644 5055", "date": "2026-06-08" },
+    { "customer": "Romany Landscape — Fila outdoor sealer 300 sqm", "phone": "+971 50 461 9390", "date": "2026-06-23", "note": "→ Mudassir; sealer TBD" }
+  ],
+  "excluded": [
+    { "customer": "Mapefloor ED inquiry", "phone": "+971 56 784 1047", "date": "2026-06-11", "reason": "no reply from customer — no category per Tarun" },
+    { "customer": "+971 58 103 2895", "date": "2026-06-06", "reason": "contact card only, no inquiry content" }
+  ]
+}
